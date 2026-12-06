@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:19+00:00",
+ "updated": "2026-12-06T11:47+00:00",
  "items": [
   {
    "title": "AmidTech LLC lance son nouveau site : logiciels de gestion, applications et matériel informatique",
@@ -20,6 +20,14 @@
    "date": "2026-11-02T05:00:00+00:00"
   },
   {
+   "title": "Africa Tech Festival 2026 puts Africa’s digital sovereignty and AI leadership in focus",
+   "source": "Africa24 TV",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX01VMFZ5T2ZBOHFSVU45UkNmU3NCblNLOUs5bExlUDNsZXUzMEJUOWoyVlhBVVNKNkN5ZHRHZUxYU3V2cGVmNUtwWURIMlFvaFM1ekl4U1Nxa0c4TGRibUdwTWQzakZzb2M2STdtVFoyT0otX3pMZGtKZW5Ld3NndzBwQjNuS1R0dFdfazJsQm54TzdmeFoxOTlVTGFFZGRsd2ZCYy1lWUk0a01jQkE?oc=5",
+   "lang": "en",
+   "cat": "tech",
+   "date": "2026-12-04T22:33:39+00:00"
+  },
+  {
    "title": "Une exploitation minière durable au Ghana",
    "source": "DW.com",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1JZc3hMNXhGZHgtczJ0S1BXYVZOWUJuQkFfbkR6Y0N6d2xybEVRMFlBcVo3NW5DLWpTa01wOF9ja0p4SW50UG9sc2hpUTB1Ykdvb1pfNi0tS2NzbVMzQjhjd19oVXZZQVNSbExaLWlQX09qbmxVRHFKZTdwWVJreHN5OFVYTHNRY3Ew?oc=5",
@@ -34,6 +42,14 @@
    "lang": "fr",
    "cat": "tech",
    "date": "2026-12-04T11:48:00+00:00"
+  },
+  {
+   "title": "Orange Tunisie, seule entreprise tunisienne dans le Corporate Startup Activity Index 2026 de StartupBlink",
+   "source": "Webmanagercenter",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYkpNeFpoTHdIYnBfWmh3bU5RUGJFclFDdGJFVXNIMlVKcmNKcDZocFhfdGxtMVNLd1UzQ3ZYUWdUcVZ2Ri1SRXd3aWRfTUVMekZEbTVmcVEtRkpTdldkTjFrc3U3dWdUY2RSdURQbUY5SG9aNzZ6S3BsV0t5R0twR2FQbWctTXpEbTQ0NmNlOWxQcHRoUHhsSUJFZ1FKOElxcWhoOVl3MGRXLWpucU83SFFmdm96VmZhRGVuM0pXQjNNMGI3WnM2OW9sRlh6Z0k2WmRxUnhRaEt1UkhWbEs3b2x0SEZVaEdlQ2NqMQ?oc=5",
+   "lang": "fr",
+   "cat": "tech",
+   "date": "2026-12-04T11:40:07+00:00"
   },
   {
    "title": "African Startup News (Des 4, 2026)",
@@ -92,12 +108,20 @@
    "date": "2026-12-03T10:39:48+00:00"
   },
   {
-   "title": "AWS and OpenAI Expand Partnership to Strengthen Enterprise AI Security",
-   "source": "TechAfrica News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjNhMXV5enN1VUV4ZmdqRHUwbFJmYWdLbWRteEEteWJxMFBUc25RMTZXa0pmNWtucEI0WjlXV0M0UlZMNGJXZzVlRS1VLWRNenNmQ2FHM0Jqd2tkLXdqUXVVZ0dUMzIzU19CNU5HcUNUNzAxVjJfLWg1XzlfM3pMRGRFOHVVNTNIRHRCMDZhcFhyWWl5VlE?oc=5",
+   "title": "Niger : l’État soutient un projet de raffinerie d’or de 5,49 milliards FCFA à Dosso",
+   "source": "Bénin Web TV",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FVFozWWRfMEEtbnlXeFJ4NS1qU0dDX19YOFEzSjNSZGxDUVFOTjlsbDh6UEhhVmtNQXVyRTBDWF9HNEQwUVNGNjMtNkRyQ3ZIWTVKWTlKb1ZPYlZlNkJiZXNtdHg4WnVFVGFnZVVCcHgzY0xOMXc?oc=5",
+   "lang": "fr",
+   "cat": "niger",
+   "date": "2026-12-03T06:48:42+00:00"
+  },
+  {
+   "title": "LoftyInc Raises More Than $60 Million To Help African Startups Reach Series A",
+   "source": "Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSmplMkJZLVhCSHVkSHo4SWpjYnhZVUhDR3oxakRsdlJ4OUJwVmR4RW5FTUJwcEJ2dklkSTJOcGFueEZLemlvMFRhNW8yWjhEMm1iN3Vrcm9PM2tfRE50bUF5S3k0eEJjMjctMDJZZDg0QjFwS3dJbW1rZGZWUlpvVGdqMjRnNjZ5V3o1YVN1dEVIMVRZakc1WTd2c28?oc=5",
    "lang": "en",
    "cat": "tech",
-   "date": "2026-12-03T09:19:21+00:00"
+   "date": "2026-12-03T06:28:28+00:00"
   },
   {
    "title": "Niger : un budget de 3 429,21 milliards de FCFA pour 2027, en hausse de 448,66 milliards par rapport à 2026",
@@ -106,6 +130,14 @@
    "lang": "fr",
    "cat": "niger",
    "date": "2026-12-03T00:20:23+00:00"
+  },
+  {
+   "title": "Mali : Roscan Gold mise 219 millions de dollars sur une production de 26 tonnes d’or",
+   "source": "Financial Afrik",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSS1EZU1QZ0MzNzVpUTVkcXhCaFVqdUFRM1AwcUJSV1EtU0tNa2JHdXhHRld0MU1oaHhRNFlRSUpFY21NNXNzUXdpVm56XzVHc1d5Zm55d3g1YVFnbGRkWTZDVnhWUnRxTXp3ZHNMNnBpckd0Y1JEcVVVXzFsLUMtZEJ4Vk5XbzVyeVBtOFN5b0VvWXRlbjFSTW5ldXR4dnk2YS1yUU0tS3VOSjV5R2tqV1g0Z1ZVV3JIRk13QzQzNDEyZw?oc=5",
+   "lang": "fr",
+   "cat": "mines",
+   "date": "2026-12-02T22:09:01+00:00"
   },
   {
    "title": "Kédougou : 62,5 tonnes d’or indiquées consolident le pôle Sabodala-Massawa",
@@ -130,38 +162,6 @@
    "lang": "fr",
    "cat": "niger",
    "date": "2026-12-02T09:15:12+00:00"
-  },
-  {
-   "title": "Logiciel RH et paie : Talenteo boucle un tour seed+ pour s’étendre en Afrique francophone",
-   "source": "Socialnetlink",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWhGREJwR2dXMlAyVWtBMm9HamtQZ3NUSmVTb0RmS04xQmRSbF9HeWw1WUt0bGZLVGlRclhyZFNIa2pUV0FwdUJVbWduSXpxWG1nbk9KN1VHU0JXakJiS3FDZ3NUTmNNZDZFU3YweVVGdmV3QTFkV1gzYUkzT0FFZnFfMHNrMzdKOThXYUdqRkpnMGs?oc=5",
-   "lang": "fr",
-   "cat": "tech",
-   "date": "2026-12-01T15:26:31+00:00"
-  },
-  {
-   "title": "Africa Tech Festival 2026 puts Africa’s digital sovereignty and AI leadership in focus",
-   "source": "Africa24 TV",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX01VMFZ5T2ZBOHFSVU45UkNmU3NCblNLOUs5bExlUDNsZXUzMEJUOWoyVlhBVVNKNkN5ZHRHZUxYU3V2cGVmNUtwWURIMlFvaFM1ekl4U1Nxa0c4TGRibUdwTWQzakZzb2M2STdtVFoyT0otX3pMZGtKZW5Ld3NndzBwQjNuS1R0dFdfazJsQm54TzdmeFoxOTlVTGFFZGRsd2ZCYy1lWUk0a01jQkE?oc=5",
-   "lang": "en",
-   "cat": "tech",
-   "date": "2026-12-01T15:16:49+00:00"
-  },
-  {
-   "title": "The startup connecting Africa's mobile payment networks",
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sOXo3SUNURi16cm9LQXZEVVFLakNkdnF0a0N6dVFRZlJsZjd5NHdNX09iQUY0NGlKWjhrNEhnSXVfZ3dVRVlOUmJucXVoOElZNkVuck9yYkc?oc=5",
-   "lang": "en",
-   "cat": "tech",
-   "date": "2026-12-01T10:00:00+00:00"
-  },
-  {
-   "title": "AWS Looks To Redefine Office Productivity With AI Agents",
-   "source": "Redmondmag.com",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0xfN3VvSVY0aW1MYXktMnhmc0otd1FiNzRlQWtEUXMyNmhfVktFNlVYMm15WmdMM0JMdm5jc01CWXl5cVI3UHlWRlhsNi1hUWFzek4xdkoxdTZwNldUVEtTZ0hYVDl5amUtWFl4Vm9xUjNnRk5BaTlCTEFQbXhmQzliQVlJVi1WVTZ3cUMxdm1PWDB0MVpjYmVsY0F4S3Rfb3B0WHhGRQ?oc=5",
-   "lang": "en",
-   "cat": "ai",
-   "date": "2026-12-01T08:00:00+00:00"
   }
  ]
 }
