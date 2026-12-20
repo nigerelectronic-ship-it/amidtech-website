@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:16+00:00",
+ "updated": "2026-12-20T21:30+00:00",
  "items": [
   {
    "title": "AmidTech LLC lance son nouveau site : logiciels de gestion, applications et matériel informatique",
@@ -18,14 +18,6 @@
    "lang": "all",
    "cat": "amidtech",
    "date": "2026-11-02T05:00:00+00:00"
-  },
-  {
-   "title": "SIPEN 2026 : le FDSUT présente ses actions pour la connectivité et l’inclusion numérique",
-   "source": "Socialnetlink",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFFTTjhlSmZxSnBKVXhuMm1EdGpIcjd6RUZVbl9weE1pYjdkRnBhQUxQN096c3l6U2R0RjNISTA3alplUnFWZkN4Q29SY3FiSjlrc1liOVpsQ0tvMGhXZnFBMFRBNGVsSjFEb0dScjVzYkJCeWdSQU4yVnlQVVZKMTAtalRsUkJYb3ZMTlQzeW5ZbWZKRHc?oc=5",
-   "lang": "fr",
-   "cat": "tech",
-   "date": "2026-12-20T12:19:19+00:00"
   },
   {
    "title": "Saudi firms turn to AI to drive business efficiency and productivity, Snowflake says",
@@ -60,6 +52,14 @@
    "date": "2026-12-18T08:55:00+00:00"
   },
   {
+   "title": "IA : MEST Africa investit 100 000 dollars dans Afriklang, qui collecte des données vocales en langues africaines",
+   "source": "Socialnetlink",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalk3U3J6ak0yZ0c3U1VnY21ORHA3STlHQ2JzTVdMd1lSUmh0TGtPZFVtdmtZemFGdlM0dHJfQ2N1azY1Y0c4VUJyWWtvRS1MbWdYOUprVEs4anNpbUU3NGlLQkNNTEdWWnl6X1pzenZBT2lqckF2RDdaaHJxTWMwaURrcTNBS3BTaFplX3FpZmpodFJSM1RtYmVkYVNuUnBiNlE?oc=5",
+   "lang": "fr",
+   "cat": "tech",
+   "date": "2026-12-17T15:06:32+00:00"
+  },
+  {
    "title": "Où est passé l'argent dans le secteur technologique africain en 2026",
    "source": "TechCabal",
    "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNZDQwMkt3c01ha1FfRVRWU3JFSldaOTBBTEtROHg2REd0N1o1ajEwNkhGQ0h0OWNCQ3k5STQtdGxlT2ZKQWNVeVhTTkotQTNGeWcyRVA0a1hhZW9wbVNqajJGZzdMZTV3Mks4aFR3bFVxUXVlOWllLW1zYW5DUDFraG4yYUR1bU1pMjBldWxLSU52NGpwb01nMGZrN1hyVThqS1dJZEtyRVZLTVRMRDM4WXVibFRQSmdIa0FDcUpEd3FSZWx0TnZHeHlTM29mNzQzbVJOcUt1c29PdkJKRFdpR0lSWDBqNERSakw1aFNsZFc2aGRVWlZ6Q19nMDlPQ3ZyV0tVQ1FobDc1UTRxTjhpbFAxTXdScUdkYTZKRUI4aWZCVWdoTzNmMWpnMDdHV0pYY0p6dlFjYTFERk43cU1KUTYwdkdBb1RLRk9JYmpmcV9UZl9QUG1qeVUxbXdaXzFLb2djZ3Q5aFhNUQ?oc=5",
@@ -74,6 +74,14 @@
    "lang": "en",
    "cat": "tech",
    "date": "2026-12-17T13:17:16+00:00"
+  },
+  {
+   "title": "Au-delà des ports, Djibouti entrevoit un avenir dans l'or",
+   "source": "La Tribune",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWNvN296ekFia0dHRklfcWZUcWpaOFpaZkhibzJUMjRWendnUWZqaDcwZzRvYklWeEdiTDNIQVpyS2t6bUxvak91SFd1MkZzNHhkeGMwcUlLRkU0Z2VJSm1FaHRtYlZpaE9nbkZCc3JqY0QzNFlnYWNkNFI4aF9nQnVpNjJ4ME9vSXc1cTZzZzFSUkN0NXk2OWQzY3lsT2paQi1JM2xnQUJyNEE0OHZrMnNLa24?oc=5",
+   "lang": "fr",
+   "cat": "mines",
+   "date": "2026-12-17T12:26:57+00:00"
   },
   {
    "title": "Kamel Moula : «2027, année d’accélération de l’investissement»",
@@ -154,14 +162,6 @@
    "lang": "en",
    "cat": "tech",
    "date": "2026-12-15T11:47:09+00:00"
-  },
-  {
-   "title": "Sénégal/Diamba Sud : Boya SA signe sa convention minière pour un investissement de 397,5 millions USD",
-   "source": "Financial Afrik",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbklUTUpISjZTU3RYeEVSN0hLaVFFUUhSV2pBYVVCbHBRZ0FGdXJDeF9YUDFTVVJZb09MTWxERExNb1BXcXhSa2plNWlvNjJHUnV2YWdYU3ZIZzA0eEIxR2pjRzVERGEtYkxfOFdBWDZ2VFVpNjlXZFJXM1dSSmpneHJTZXkwbUg1M0FjTERzQU1qYWFSMUg1SnBHd1NxLWtrLS1hWjBLRFRrOWh0YjA5R1BtejhEcUgyVHFnamxudVpBODUwVG9nTjE4emRldWtWSzh3MlRoYkI?oc=5",
-   "lang": "fr",
-   "cat": "mines",
-   "date": "2026-12-15T11:27:38+00:00"
   }
  ]
 }
