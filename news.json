@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:42+00:00",
+ "updated": "2026-12-22T22:59+00:00",
  "items": [
   {
    "title": "AmidTech LLC lance son nouveau site : logiciels de gestion, applications et matériel informatique",
@@ -20,6 +20,14 @@
    "date": "2026-11-02T05:00:00+00:00"
   },
   {
+   "title": "Mistral lance « Discovery », une équipe de recherche pour démocratiser l’IA scientifique",
+   "source": "Socialnetlink",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2FIZWJnYkhnZ1ItVVVsa0dtdjNZcHBYQ3phTUhZNW9TbDBMREJrcVcyT2xscDVWTllmVVdQdWxUdlpaR2VzanFYakR2VkFJMlgyYnBiVzZiQmdFanRBVk5zQlByVlJocllqV2lyN2M3WWF2Q2ZIMVJmWlpZSXBVXzJ1elN1TFlnLVRpQVBzbGpnQXJ2X2lGaWRSQTlvc0RGMlIzVF9OQkFyUXdMYi00dmt3OW1TTS1zWWxQMXV3aUZSdw?oc=5",
+   "lang": "fr",
+   "cat": "tech",
+   "date": "2026-12-22T22:47:49+00:00"
+  },
+  {
    "title": "Why AI has elevated business process management to the C-suite",
    "source": "CIO",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUczYWZ0NDRkMVRxZ0o4M3NVS1BQSnM3Vy1DLUdVRzhkM3o2MmUzU0xGYWJZREE0eHRNa1hlWXVOYmNkU0FfN1J1MlFKa3F6RUNiNWhpOXBnVmhVT3VGZU1tLV94U0RHcU1aOU53QjU2cVlsMFFtdDlUVTU2MU5Hd05zdTk1ZTNGRlFzRDh1bjFrLWlPdV9HTTB0QmJNaWxVTzF2NmRR?oc=5",
@@ -34,14 +42,6 @@
    "lang": "en",
    "cat": "tech",
    "date": "2026-12-21T15:49:49+00:00"
-  },
-  {
-   "title": "La vague d'acquisitions du secteur technologique africain se dirige vers un test de rentabilité en 2027.",
-   "source": "TechCabal",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ18xV0w1cUM5WDh1Wjk5M1lPaXVQSXRqY1NDaUhSdnE3UHZxYWNIUkdEOXJOcXo1bkZPdXByWVNBNk4teC1CeG45d05wX0xabENCYXEyZUNIVnVKMkNVcHhSOWk1aDd0eG5TR1dqSWpReVkxbFdLMVRncjZtUDc4SV9rNlB4bzI2SEdWdEV1VHVvR0pwOFJCXw?oc=5",
-   "lang": "fr",
-   "cat": "tech",
-   "date": "2026-12-21T08:50:23+00:00"
   },
   {
    "title": "African tech's acquisition wave heads for a cash test in 2027",
@@ -125,8 +125,8 @@
   },
   {
    "title": "AI investing is about more than productivity. Companies will also spend billions protecting themselves from AI.",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcXVndVJXenVfUEp0TWlwaGQzem9vOE9XTnJCcVV5SG9nSzU0T3RZdW94eU9WLWU0RDVvSElfYUNPRVUtM2J6ZGlFcDlvdGFZaVZhY2dqb0FKZzhGY2dSTS16WXpnb0hOZ2lJd01GV0lWVEJtQzhIWEdUMnVuandPdWNNVHIzcVl5Vm9KN3hTVnB0a1Judm94azBQVkh6bWVQOE1LYVJHYTE5Smc4ZlVQWEROMFRuYkZSZldlVWx0YUpZTXFDci1zMmhNa1VTSHFNT2FBTlFfTklYSkNWTFBLZ2NMOGR4d0diRTlRUGp6WjdfTUM2VEROZEViSHJkQQ?oc=5",
+   "source": "investingLive",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPckdaUVFYTS12azNwcDVfV096bFlYRVVEVnR5SzdnbllXYzBRdGgyN0JqaDZrb2xnZ3JpV2pEVTBHQXozdHdGOGpxOVU2aUhNZGtUeUtfNEl3dnBSOUNLZ3o0UC04XzVRTHppcDhNWXVnSVY0Z2lRT2hWMVlNWTJLYTdOcXQ5djU4dGUxbHhJaV9EUHpXRFlXcG1OdVdpcFFHT0RCdHM5bmplVXE4Qnd4MFJfbFQyTzNGT0pfbjdELWxJR2pVUnBYc2N3M2dnR3Y0NWVRQi1rbXJneTg?oc=5",
    "lang": "en",
    "cat": "ai",
    "date": "2026-12-17T08:55:17+00:00"
