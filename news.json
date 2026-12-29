@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:59+00:00",
+ "updated": "2026-12-29T17:12+00:00",
  "items": [
   {
    "title": "AmidTech LLC lance son nouveau site : logiciels de gestion, applications et matériel informatique",
@@ -20,6 +20,14 @@
    "date": "2026-11-02T05:00:00+00:00"
   },
   {
+   "title": "The AI productivity paradox: Why cyber resilience needs to be a channel priority",
+   "source": "IT Pro",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3V3R2pfNE5iMFJEU2psZXRxS1J1dERObzE1dUtRYkswaWFDTHpjZ3FydFhZc1pZQjdvVzRsVjhUaWF0RzlUZGJUaU9KSmlqQ3RxbzU2a2kxRElGYkpWUHRNNm1ZU1hhY1Y5TjJoTHlzWUhpWEI5SU1BWHhDeURIc3NFYlVRY3RyN296bExTRUQ5cnNOX2xBbTNqZHJBYS01UGlIMU5WQjhSVjVYemRGek4xQVlpVERUSG50RFpvZnQ3WFM1RUhYS3lrWmZ1ZlZHdmhabA?oc=5",
+   "lang": "en",
+   "cat": "ai",
+   "date": "2026-12-29T08:00:00+00:00"
+  },
+  {
    "title": "Business journalist predicts we'll see some 'real AI productivity benefits' next year",
    "source": "Fox Business",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sMHVjbXRMaGg3LXBVT1NHOUl5MHQyc0xNeGRKbHViT2otVFBQSlRmTFdvT3VQM1ZCVGNDbWdLSmJGdkhBZjZlTzVUek8xNmFzNTNNVU5pWnM3emc?oc=5",
@@ -36,28 +44,12 @@
    "date": "2026-12-28T05:26:47+00:00"
   },
   {
-   "title": "Mali: quand les orpailleurs traquent l’or, les pêcheurs craignent le pire",
-   "source": "Le360 - Le média des actualités du Maroc",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRDZsa2ZfU3lCMFI3Qnl5NHNIWV9naE04ejJGQ1AzZUVsS1BBUFpHYm1JYWNqR0xxcFlNcXFUTnRIWmxNVERBWGcwQXg3MEtwRzdOanZicjNzV1l3WVR1ZkRhRV9HX1VaRm1ueFVsWUlFelRSX1lNZ2w5OEJON3lfYkxWZzQtc0hEdHU1eGxBa19QV3FJUXVwMkNmMHlzMXhuVmpReFlxUkc3bElFN2FvWUZROVBkNWlaTnJ6Y3ZMRTR5UQ?oc=5",
-   "lang": "fr",
-   "cat": "mines",
-   "date": "2026-12-28T05:15:00+00:00"
-  },
-  {
    "title": "Technopark : une nouvelle feuille de route pour accélérer la croissance des startups marocaines",
    "source": "Industrie du Maroc",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnMxd0VwLXk1WlBWWWs4WWFKWjIxUlhJckF4M0ZER25sZEU4amY3OUhlUmNQUUhQYktRYXlKLUlhbVV1Q192bDhuNzVTNjdldmUxVEdaY3hIMWtUbGNKMEtKZ2pIUEpJUnEtM3RSQ0ZfblRRRGhXdWlwdW8zdDdIOExMNU1sajVFUzVpT3hRbTVRZHktMEYxT3hvMG9rbzN6VXA0WHJLZlBha2Ridnl6OXUzSnpXQk0?oc=5",
    "lang": "fr",
    "cat": "tech",
    "date": "2026-12-25T13:52:28+00:00"
-  },
-  {
-   "title": "Libye : 198 tonnes d’or illicite exportées en onze ans",
-   "source": "Afrimag",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4U0VWMDFHQkhTRFltX0VCblpfMXBkWXU0NFZRb3ZXUTBqVkxtLU10ZDFLTXg0d0tNZjRhcmZEZWEzWFB5ZGVfQzdkSjhOSVdZQmJmY3YwNmNkTldsTEVuRF9PN19JNmF1Tmc?oc=5",
-   "lang": "fr",
-   "cat": "mines",
-   "date": "2026-12-25T09:44:24+00:00"
   },
   {
    "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
@@ -132,22 +124,6 @@
    "date": "2026-12-23T14:00:00+00:00"
   },
   {
-   "title": "Afrique économie - En Éthiopie, les exportations d’or décuplées grâce à la fin de la contrebande",
-   "source": "RFI",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaW9TWXNHU2hZb044OVJkcWJxWDh0WEdNMXp4WnByUW1MbFNrWHFreFV4cmdhTmJQWTdseFlMVzl3UVNSeDdXMDlVbmkxeW5XVlBQc3JtUXZnWFM4Mkg3Y29vMVNJeFFxcUliVU54V3hLQWV6MHlaMXZGNHZJcHRhUXB5M2FEa1RHWDhFSXY4eVJESmV5WEw1N2FCX3lfMHpDX3Bsd1RXSlRjcmxBT183OGE3ZkdGZHg2VGRoSG1OMXZoTkM2MDdjdlBTenFtazlEUkVmb0stSXRfbU1Xa1E2bF9kRzBoNERaODJCWlppS0N2NmVfUkE?oc=5",
-   "lang": "fr",
-   "cat": "mines",
-   "date": "2026-12-23T03:00:36+00:00"
-  },
-  {
-   "title": "Burkina Faso | Mines : l’or porte les recettes minières à plus de 928 milliards de FCFA",
-   "source": "Afrimag",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR1dTZjMwT3Jqc2NRaU4tUDRMdkVQWlFzbWphR1JTam8zeWlYeEpWWmwzOXc2cEgzc0JXMi0zZFVnUjNTRHhJLXo1THdpZmx0d2Q5RlRMSi0xV1RlQlZ6LU9ucFlRcDVhSThVd2lKMXZJeEgwaU1sOTVYSHdxT0FTdg?oc=5",
-   "lang": "fr",
-   "cat": "mines",
-   "date": "2026-12-23T00:31:15+00:00"
-  },
-  {
    "title": "Mistral lance « Discovery », une équipe de recherche pour démocratiser l’IA scientifique",
    "source": "Socialnetlink",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2FIZWJnYkhnZ1ItVVVsa0dtdjNZcHBYQ3phTUhZNW9TbDBMREJrcVcyT2xscDVWTllmVVdQdWxUdlpaR2VzanFYakR2VkFJMlgyYnBiVzZiQmdFanRBVk5zQlByVlJocllqV2lyN2M3WWF2Q2ZIMVJmWlpZSXBVXzJ1elN1TFlnLVRpQVBzbGpnQXJ2X2lGaWRSQTlvc0RGMlIzVF9OQkFyUXdMYi00dmt3OW1TTS1zWWxQMXV3aUZSdw?oc=5",
@@ -156,12 +132,12 @@
    "date": "2026-12-22T22:47:49+00:00"
   },
   {
-   "title": "AI Productivity Gains, The Billable Hour, And The Broader Challenge To The Professional Services Business Model",
-   "source": "Legal 500",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMUZ4cVNvbjZLbWR3eEh1VzEyNkVTY2NfdUVaNE8xX3d6WnZMQXJPdzBQTlZoLW90R2VTYjlxTV9wQ0g3Q0JpTDBOMTNoMFdBSWFCTVJhQkY0V09zTlM1QlNqTGIta1daYzcyNjIyQU80bEM1WUtGVGhqVUh0WkFSUl9QcUV5UE5SWmFTS3ZET0VKZzZqbXJNb3ZWc1I0elZBbWhqU21ZSkVfeVdjem1DdGVvVjd4Q3hERGdEM3VLaHFpcmlsOHVEOFdwRTM0ZmZ3cFdxMnY0Vlc3aG5EWnZKTWdZSmphU0FoSDFNN3NBWVNnQ3N3ODFPMjNGNlliSjctaFE?oc=5",
+   "title": "B2B SaaS Market Size to Reach USD 959.81 Billion by 2033 at 11.98% CAGR, Driven by Enterprise Digital Transformation | Verified Market Resea",
+   "source": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMmlTUTg1dVNnQmFZTUVCakFMNUZnT2Q4eDhMOWJoYkhHLV9LWHRWOGI5VmRtbTBQS0tRc0FtYW5UOWQwQ3ZzbVAzY3BJajItc0NwYlVocm5aQm05aXlIWUhFX201SzctRG02WnhYT05VLUZUWjFmNkpnRGp6Zzduaml1V1o0MHNyX3habG5ob1RQS0xKNlFTN1B3Q0F2X2VVXzd4Z2RSUzFJeHZCWkpxZ2xhOFowM01WU2tEVVRQNW9idUdxUGkwN2N5dFdXN1p1X1RMLWxMczU4VE44eWVhWHFPRjJ1QmhmQVFweHo4cVJHMkcyS3JtLWVqR2kxRGNzallVRS04WVVNT1BCb3d1bXYtN0dYMENGMm5Ld3RTbGVkbFNmcVVuYVdjdFcxbDVsN2RJWlRGMVpHV3IySXAyOA?oc=5",
    "lang": "en",
-   "cat": "ai",
-   "date": "2026-12-22T17:50:39+00:00"
+   "cat": "tech",
+   "date": "2026-12-22T17:34:00+00:00"
   }
  ]
 }
