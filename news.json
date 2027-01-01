@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:44+00:00",
+ "updated": "2027-01-01T17:19+00:00",
  "items": [
   {
    "title": "AmidTech LLC lance son nouveau site : logiciels de gestion, applications et matériel informatique",
@@ -18,6 +18,14 @@
    "lang": "all",
    "cat": "amidtech",
    "date": "2026-11-02T05:00:00+00:00"
+  },
+  {
+   "title": "Plan jeunesse : quelle place pour le numérique ? Le bilan 2026",
+   "source": "Socialnetlink",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEZCZHdKdDZ0a1FELUJSRWJfWlc5THllUnVmMTg5WXBhOGF5Q2U3YUw3YmgxN29xdmdUS3JYYlBRQ25LbGdMNWMycnI5LXBuODQzQXA4MV8xS1JtZ3NJbnFaU2E5MHdDUGJyZy1nM2ttRzctVWxLcmg0dWczcUpQNFNDNFdNMGZ1eUtoUVk3QzZ6ZHFqNHRvSWtVZ0ZXZw?oc=5",
+   "lang": "fr",
+   "cat": "tech",
+   "date": "2026-12-31T23:34:47+00:00"
   },
   {
    "title": "Top 10 predictions for technology companies in 2027",
@@ -100,20 +108,36 @@
    "date": "2026-12-30T00:27:52+00:00"
   },
   {
-   "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
-   "lang": "en",
-   "cat": "ai",
-   "date": "2026-12-29T16:03:54+00:00"
-  },
-  {
    "title": "The AI productivity paradox: Why cyber resilience needs to be a channel priority",
    "source": "IT Pro",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc3V3R2pfNE5iMFJEU2psZXRxS1J1dERObzE1dUtRYkswaWFDTHpjZ3FydFhZc1pZQjdvVzRsVjhUaWF0RzlUZGJUaU9KSmlqQ3RxbzU2a2kxRElGYkpWUHRNNm1ZU1hhY1Y5TjJoTHlzWUhpWEI5SU1BWHhDeURIc3NFYlVRY3RyN296bExTRUQ5cnNOX2xBbTNqZHJBYS01UGlIMU5WQjhSVjVYemRGek4xQVlpVERUSG50RFpvZnQ3WFM1RUhYS3lrWmZ1ZlZHdmhabA?oc=5",
    "lang": "en",
    "cat": "ai",
    "date": "2026-12-29T08:00:00+00:00"
+  },
+  {
+   "title": "AI tools alone are failing companies as productivity gains widen sharply",
+   "source": "ET CIO",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNUlyWG40Nk01cTJBWFRQQm9FeWlCN3kxaDJnY29XNnlmdWlTRFMyclB3VHFxNjZUay1INEV6Um1lVUR1UVFDSGdzWXpLX0o0MjJRTGRDalEwTnBIUTdhdFF6US1DeUNuTGw2U0FYb2htc1FpRUNGcWRrSGY2THgyTjcyVlEzcU1icEZ4SXhfVG9ORlZ3WEJEeGFtSlE0Si12LU1zaVlnQ0RrLTJLTk5tMV9sX2IzSzhHTl9xSHI1X0JVb0c1VmVlMV9FQXdNdjNFU2F3U1lFZWk4dXgtMThTN3VEV2NQdkHSAewBQVVfeXFMUEdJV0piRGQtdmJINjNsVTJCbnBFTHVLSXdYOFFBVXROSE1WNEFOVDBYV2xwa3IyS0ZJbnNZcGRmT29FZ1pWV0Fmc0k5Um1ObWVyU1ppaS0yV08zU0kzcTdWblU5SU56SzcwcnJIRXRzQ0pPekI2eXVwZmxLUmRVeExydzlQU0V3SUlTUXdURGdlYnNvUjhwdFhZV3VaVG5Ma1lYaGoyMlFNdGpxWVVtNEs5VDNiZTlMX1poazVCcjRCZWpxYjJoVF9Za1VZY2tQS2ZSZEZoV0dHSGs5RzRyX2x2amhRRHFSUGJzWE4?oc=5",
+   "lang": "en",
+   "cat": "ai",
+   "date": "2026-12-28T13:46:40+00:00"
+  },
+  {
+   "title": "Watch Business journalist predicts we'll see some 'real AI productivity benefits' next year - FBN",
+   "source": "FOX One",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTWFycUN2VkVEZkd2WExmdlJOYnM5YVBLR3JZeHN1Ty1qZVZUNTBMMGo1RHlOZ182Q1V2YzJJbmxiTlpoRXhmSUhjbDBpUDl6UENzZnQyNEw5MG44ZkFGTlhCbDRsczdhVGNmOW9WdkpEdlZ3bzA4eE9kMXpKVkozWnItUFNQQVpLeElUazZyOGo3dFFPWXJwT3g3QUd3c3gzbnYtdjM0cEdqSHZYbVF6aVlWUkVwY25UTmlnV1lMckJNZnNWUy1B?oc=5",
+   "lang": "en",
+   "cat": "ai",
+   "date": "2026-12-28T13:40:56+00:00"
+  },
+  {
+   "title": "Top 10 2026 : les femmes de la tech qui ont fait l’actualité au Sénégal",
+   "source": "Socialnetlink",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTBpRmktZ1NXd1FoZE1jaUcxbzVJMExJcnFNZ0hmT0FYTmFGZmU2Wm0yM3hpVHMtbS0yQ2RWdnRCdlA3ZDd0NGwxYzBPR19vaGJFQU5JRWNKTkxfeEVUQkFnbFMzcWtZUHNJdVhocG0teWl6RHMybnV2ampUMlpjUzFObG5IZEJQaHNkcU90ZUw?oc=5",
+   "lang": "fr",
+   "cat": "tech",
+   "date": "2026-12-28T05:33:17+00:00"
   },
   {
    "title": "Connecting Africa's hot startups that made waves in 2026",
@@ -138,30 +162,6 @@
    "lang": "en",
    "cat": "ai",
    "date": "2026-12-26T13:00:00+00:00"
-  },
-  {
-   "title": "Egypt's Tactful AI Secures Investment From Former E& CEO Ahead Of 2027 Series A",
-   "source": "Tech Build Africa",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kalY2bllkWUJFQVAzS1A0cXF4dzdCMUdHOGY5STlhM252WlpzSkdrTlNuYk83QmN2ZXVuZHFXZUhpNElVeHlFZHZZbF8wb2NDM19OTlY0dmlsMDRRYlNMMFFWZzNVYk40Q3NwMjM0cE9WY0E3MzFYd0FVTDY?oc=5",
-   "lang": "en",
-   "cat": "tech",
-   "date": "2026-12-26T09:45:37+00:00"
-  },
-  {
-   "title": "Technopark : une nouvelle feuille de route pour accélérer la croissance des startups marocaines",
-   "source": "Industrie du Maroc",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnMxd0VwLXk1WlBWWWs4WWFKWjIxUlhJckF4M0ZER25sZEU4amY3OUhlUmNQUUhQYktRYXlKLUlhbVV1Q192bDhuNzVTNjdldmUxVEdaY3hIMWtUbGNKMEtKZ2pIUEpJUnEtM3RSQ0ZfblRRRGhXdWlwdW8zdDdIOExMNU1sajVFUzVpT3hRbTVRZHktMEYxT3hvMG9rbzN6VXA0WHJLZlBha2Ridnl6OXUzSnpXQk0?oc=5",
-   "lang": "fr",
-   "cat": "tech",
-   "date": "2026-12-25T13:52:28+00:00"
-  },
-  {
-   "title": "Libye : 198 tonnes d’or illicite exportées en onze ans",
-   "source": "Afrimag",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4U0VWMDFHQkhTRFltX0VCblpfMXBkWXU0NFZRb3ZXUTBqVkxtLU10ZDFLTXg0d0tNZjRhcmZEZWEzWFB5ZGVfQzdkSjhOSVdZQmJmY3YwNmNkTldsTEVuRF9PN19JNmF1Tmc?oc=5",
-   "lang": "fr",
-   "cat": "mines",
-   "date": "2026-12-25T09:44:24+00:00"
   }
  ]
 }
